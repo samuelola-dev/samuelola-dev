@@ -1,66 +1,108 @@
-## 👋 About Me
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Samuel Ola</h1>
+<p><b>Full-Stack Developer | Computer Engineering Student</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=JavaScript%20%C2%B7%20CSS%20%C2%B7%20HTML%20%C2%B7%20EJS" alt="" /></a></p>
+<p><a href="https://github.com/samuelola-dev"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a>
+<a href="https://x.com/SamuelOla175648"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=x&amp;logoColor=white" alt="X: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=samuelola-dev&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/samuelola-dev?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/samuelola-dev?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
-Hey, I'm **Samuel Ola** — an **aspiring full-stack developer** and **Computer Engineering student at Obafemi Awolowo University (OAU)**.
+## About
 
-I'm **backend-focused**, primarily working with **Node.js, Express, and SQL**, while strengthening my frontend skills with **React** and modern UI development.
+<table>
+<tbody>
+<tr><td align="left"><b>Core stack</b></td><td align="left">JavaScript · CSS · HTML · EJS</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">9 repositories · 7 stars · 1,099 contributions this year</td></tr>
+</tbody>
+</table>
 
-I recently built **KOVA** with my team and we won **1st place at a buildathon** 🏆. I'm currently focused on building real-world projects, deepening my backend engineering skills, and growing into a well-rounded full-stack developer.
+## Featured projects
 
-Outside of coding, I enjoy **music 🎵**, collaborating with other developers, and building things together. I'm always open to **interesting projects and collaborations**. 🚀
+### <a href="https://github.com/samuelola-dev/Tic-Tac-Toe-Game">Tic-Tac-Toe-Game</a>
 
----
+Fun and Interactive Tic Tac Toe with multiplayer, AI bot, and engaging UI
 
-## 🌐 Connect With Me
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">2</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://tic-tac-toe-game-u8ko.onrender.com">tic-tac-toe-game-u8ko.onrender.com</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/samuelola-dev/Tic-Tac-Toe-Game">Tic-Tac-Toe-Game</a></td></tr>
+</tbody>
+</table>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/samuelola-dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:samuelola.dev@gmail.com)
+### <a href="https://github.com/samuelola-dev/product-list-with-cart">product-list-with-cart</a>
 
-## 💻 Tech Stack
+My first React project challenge from Frontend Mentor
 
-### Languages & Frontend
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://product-list-with-cart-dam4.onrender.com/">product-list-with-cart-dam4.onrender.com</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/samuelola-dev/product-list-with-cart">product-list-with-cart</a></td></tr>
+</tbody>
+</table>
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
+### <a href="https://github.com/samuelola-dev/Browser-Extension-Manager-UI">Browser-Extension-Manager-UI</a>
 
-### Backend & Database
+Browser Extension Manager UI coded by Samuel Ola Challenged by Frontendmentor.io
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge\&logo=express\&logoColor=%2361DAFB)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge\&logo=Sequelize\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=JSON%20web%20tokens)
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://browser-extension-manager-ui-n9m9.onrender.com/">browser-extension-manager-ui-n9m9.onrender.com</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/samuelola-dev/Browser-Extension-Manager-UI">Browser-Extension-Manager-UI</a></td></tr>
+</tbody>
+</table>
 
-### Tools & Development
+### <a href="https://github.com/samuelola-dev/Social-Media-Dashboard">Social-Media-Dashboard</a>
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge\&logo=vitest\&logoColor=FCC72B)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge\&logo=swagger\&logoColor=white)
+Social Media Dashboard
 
-### Deployment & Platforms
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://social-media-dashboard-lux7.onrender.com/">social-media-dashboard-lux7.onrender.com</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/samuelola-dev/Social-Media-Dashboard">Social-Media-Dashboard</a></td></tr>
+</tbody>
+</table>
 
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge\&logo=render\&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify\&logoColor=#00C7B7)
+## Skills
 
----
+### Languages
 
-## 📊 GitHub Stats
+<p><img src="https://skillicons.dev/icons?i=javascript&theme=dark&perline=12" alt="JavaScript" /></p>
 
-![](https://github-readme-stats.shion.dev/api?username=samuelola-dev\&theme=tokyonight\&hide_border=true\&include_all_commits=false\&count_private=false)
+### Frontend
 
-![](https://streak-stats.demolab.com/?user=samuelola-dev\&theme=tokyonight\&hide_border=true)
+<p><img src="https://skillicons.dev/icons?i=css,html&theme=dark&perline=12" alt="CSS, HTML" /></p>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=samuelola-dev\&theme=tokyonight\&hide_border=true\&include_all_commits=false\&count_private=false\&layout=compact)
+### Also
 
-## ✍️ Random Dev Quote
+<kbd>EJS</kbd>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)
+## GitHub activity
 
----
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">1,099</td><td align="right">3 days</td><td align="right">21 days</td><td align="right">7</td><td align="right">9</td></tr>
+</tbody>
+</table>
 
-### 👀 Profile Views
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 76% &nbsp;·&nbsp; <b>CSS</b> 14% &nbsp;·&nbsp; <b>HTML</b> 10%
 
-![Profile Views](https://komarev.com/ghpvc/?username=samuelola-dev)
+## Contact
 
+<a href="https://github.com/samuelola-dev">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/SamuelOla175648">X</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samuelola-dev">GitSkins</a></sub>
