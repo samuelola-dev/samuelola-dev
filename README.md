@@ -26,73 +26,38 @@ I'm passionate about writing well-structured code, building maintainable systems
 Outside of coding, I enjoy **music 🎵**, collaborating with other developers, and exploring new ideas. I'm always open to interesting projects and collaborations. 🚀
 
 
-## Skills
+<p><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=700&size=28&color=A78BFA&vCenter=true&repeat=false&width=400&height=50&lines=Skills" alt="Skills" /></p>
 
-### Languages
+### 💻 Languages & Frontend
+<p><img src="https://skillicons.dev/icons?i=javascript,react,html,css&theme=dark" alt="JavaScript, React, HTML, CSS" /></p>
 
-<p><img src="https://skillicons.dev/icons?i=javascript&theme=dark&perline=12" alt="JavaScript" /></p>
+### ⚙️ Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql&theme=dark" alt="Node.js, Express, MySQL" />
+  <img src="https://cdn.simpleicons.org/drizzle/C5F74F" height="48" alt="Drizzle ORM" title="Drizzle ORM" />
+</p>
 
-### Frontend
+### 🧰 Tools & Deployments
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" height="48" alt="Git, GitHub, Postman" />
+  <img src="https://cdn.simpleicons.org/swagger/85EA2D" height="48" alt="Swagger" title="Swagger" />
+  <img src="https://cdn.simpleicons.org/render/FFFFFF" height="48" alt="Render" title="Render" />
+</p>
 
-<p><img src="https://skillicons.dev/icons?i=css,html&theme=dark&perline=12" alt="CSS, HTML" /></p>
+<p><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=700&size=28&color=A78BFA&vCenter=true&repeat=false&width=400&height=50&lines=GitHub+Stats" alt="GitHub Stats" /></p>
 
-
-## Contact
-
-<a href="https://github.com/samuelola-dev">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/SamuelOla175648">X</a>
-
-<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
-
-
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/samuelola-dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:samuelola.dev@gmail.com)
-
-## 💻 Tech Stack
-
-### Languages & Frontend
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-
-### Backend & Database
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge\&logo=express\&logoColor=%2361DAFB)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge\&logo=Sequelize\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=JSON%20web%20tokens)
-
-### Tools & Development
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge\&logo=vitest\&logoColor=FCC72B)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge\&logo=swagger\&logoColor=white)
-
-### Deployment & Platforms
-
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge\&logo=render\&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify\&logoColor=#00C7B7)
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=samuelola-dev\&theme=tokyonight\&hide_border=true\&include_all_commits=false\&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=samuelola-dev\&theme=tokyonight\&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=samuelola-dev\&theme=tokyonight\&hide_border=true\&include_all_commits=false\&count_private=false\&layout=compact)
-
-## ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)
-
----
+<div align="center">
+  <img width="99%" src="https://streak-stats.demolab.com/?user=samuelola-dev&card_width=900&hide_border=true&background=1e1b4b&ring=7c3aed&fire=A78BFA&currStreakNum=E9D5FF&currStreakLabel=A78BFA&sideNums=E9D5FF&sideLabels=A78BFA&dates=C4B5FD" alt="GitHub streak" />
+  <br />
+  <img width="51.5%" src="https://github-readme-stats.shion.dev/api?username=samuelola-dev&show_icons=true&hide_border=true&bg_color=1e1b4b&title_color=A78BFA&icon_color=7c3aed&text_color=E9D5FF" alt="GitHub stats" />
+  <img width="46.5%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=samuelola-dev&layout=compact&hide_border=true&bg_color=1e1b4b&title_color=A78BFA&text_color=E9D5FF" alt="Top languages" />
+</div>
 
 
+<br />
+
+<p><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=700&size=28&color=A78BFA&vCenter=true&repeat=false&width=400&height=50&lines=Dev+Quote" alt="Dev Quote" /></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=3500&pause=1500&color=C4B5FD&center=true&vCenter=true&width=800&height=30&lines=Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Make+it+work%2C+make+it+right%2C+make+it+fast.+%E2%80%94+Kent+Beck;Simplicity+is+prerequisite+for+reliability.+%E2%80%94+Edsger+Dijkstra" alt="Quotes from Linus Torvalds, Kent Beck and Edsger Dijkstra" />
+</p>
