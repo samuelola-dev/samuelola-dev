@@ -1,14 +1,49 @@
-## 👋 About Me
+<div align="center">
+<img src="./banner.svg" width="100%" alt="Animated circuit board banner" />
+<h1>Samuel Ola</h1>
+<p><b>Full-Stack Developer &nbsp;│&nbsp; Computer Engineering Student</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=JavaScript%20%C2%B7%20React%20%C2%B7%20Node.js%20%C2%B7%20Express.js" alt="" /></a></p>
+<p>
+  <a href="https://www.linkedin.com/in/samuelola-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b" alt="LinkedIn: Connect" /></a>
+  <a href="mailto:samuelola.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-6d28d9?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+  <a href="https://x.com/SamuelOla175648"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=x&amp;logoColor=white" alt="X: Follow" /></a>
+</p>
 
-Hey, I'm **Samuel Ola** — an **aspiring full-stack developer** and **Computer Engineering student at Obafemi Awolowo University (OAU)**.
 
-I'm **backend-focused**, primarily working with **Node.js, Express, and SQL**, while strengthening my frontend skills with **React** and modern UI development.
+<p><img src="https://komarev.com/ghpvc/?username=samuelola-dev&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" /></p>
+</div>
 
-I recently built **KOVA** with my team and we won **1st place at a buildathon** 🏆. I'm currently focused on building real-world projects, deepening my backend engineering skills, and growing into a well-rounded full-stack developer.
+<p><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=700&size=28&color=A78BFA&vCenter=true&repeat=false&width=400&height=50&lines=About+Me" alt="About Me" /></p>
 
-Outside of coding, I enjoy **music 🎵**, collaborating with other developers, and building things together. I'm always open to **interesting projects and collaborations**. 🚀
+Hey, I'm **Samuel Ola** — a **Full-Stack Developer** and **Computer Engineering student at Obafemi Awolowo University (OAU)**.
 
----
+I'm particularly interested in **backend development and software engineering**, working primarily with **JavaScript, Node.js, Express.js, and SQL**. I also work with **React** and modern frontend technologies to build complete web applications.
+
+I've worked on real-world projects, including **Care-OAU**, a health centre queue and appointment management system, where I contribute to backend development. I also collaborated with my team on **KOVA**, winning **1st place at a buildathon** 🏆.
+
+I'm passionate about writing well-structured code, building maintainable systems, solving engineering problems, and continuously expanding my technical skills.
+
+Outside of coding, I enjoy **music 🎵**, collaborating with other developers, and exploring new ideas. I'm always open to interesting projects and collaborations. 🚀
+
+
+## Skills
+
+### Languages
+
+<p><img src="https://skillicons.dev/icons?i=javascript&theme=dark&perline=12" alt="JavaScript" /></p>
+
+### Frontend
+
+<p><img src="https://skillicons.dev/icons?i=css,html&theme=dark&perline=12" alt="CSS, HTML" /></p>
+
+
+## Contact
+
+<a href="https://github.com/samuelola-dev">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/SamuelOla175648">X</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+
 
 ## 🌐 Connect With Me
 
@@ -60,7 +95,4 @@ Outside of coding, I enjoy **music 🎵**, collaborating with other developers, 
 
 ---
 
-### 👀 Profile Views
-
-![Profile Views](https://komarev.com/ghpvc/?username=samuelola-dev)
 
